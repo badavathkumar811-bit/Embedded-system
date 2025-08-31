@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.5a8427db.css",
+    "main.js": "/static/js/main.694d5879.js",
+    "static/media/CircuitDesign.jpg": "/static/media/CircuitDesign.1cd2f514da614af61840.jpg",
+    "static/media/smart-home-automation.jpg": "/static/media/smart-home-automation.741677b7c6532c6dc204.jpg",
+    "static/media/profile.jpg": "/static/media/profile.2de89fb154e8c20637da.jpg",
+    "index.html": "/index.html",
+    "main.5a8427db.css.map": "/static/css/main.5a8427db.css.map",
+    "main.694d5879.js.map": "/static/js/main.694d5879.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5a8427db.css",
+    "static/js/main.694d5879.js"
+  ]
+}
